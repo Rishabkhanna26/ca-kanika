@@ -1,5 +1,6 @@
 // app/layout.jsx
 import "./globals.css";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 // Components
 import Header from "./components/Header/ Header";
@@ -19,6 +20,7 @@ export default function RootLayout({ children }) {
         {/* <Navbar/> */}
         <main>{children}</main>
         <Footer />
+        <SpeedInsights />
       </body>
     </html>
   );
