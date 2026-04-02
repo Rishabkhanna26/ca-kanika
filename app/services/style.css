@@ -334,6 +334,201 @@
   color: #6b7280;
 }
 
+/* =========================================================
+   ENGAGEMENT OPTIONS
+========================================================= */
+.ks-services-engagement-section {
+  padding: 4rem 0;
+  background: #ffffff;
+}
+
+.ks-services-engagement-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .ks-services-engagement-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.ks-services-engagement-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+.ks-services-engagement-card h3 {
+  font-size: 1.05rem;
+  color: #0f172a;
+  margin-bottom: 0.55rem;
+}
+
+.ks-services-engagement-card p {
+  color: #4b5563;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.ks-services-engagement-card ul {
+  margin-top: 0.75rem;
+  list-style: none;
+  display: grid;
+  gap: 0.35rem;
+  padding: 0;
+}
+
+.ks-services-engagement-card li {
+  font-size: 0.88rem;
+  color: #334155;
+  position: relative;
+  padding-left: 1rem;
+}
+
+.ks-services-engagement-card li::before {
+  content: "•";
+  color: #009b77;
+  position: absolute;
+  left: 0;
+}
+
+/* =========================================================
+   CHECKLIST SECTION
+========================================================= */
+.ks-services-checklist-section {
+  padding: 4rem 0;
+  background: #f8fafc;
+}
+
+.ks-services-checklist-box {
+  background: linear-gradient(135deg, #002b7f, #001b52);
+  border-radius: 1.2rem;
+  padding: 1.6rem;
+  color: #ffffff;
+}
+
+.ks-services-checklist-box h2 {
+  font-size: clamp(1.35rem, 2vw, 1.9rem);
+}
+
+.ks-services-checklist-box p {
+  margin-top: 0.55rem;
+  color: #cde2ff;
+  line-height: 1.65;
+}
+
+.ks-services-checklist-grid {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+@media (min-width: 900px) {
+  .ks-services-checklist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.ks-services-checklist-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.95rem;
+  padding: 1rem;
+}
+
+.ks-services-checklist-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.ks-services-checklist-card ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.ks-services-checklist-card li {
+  font-size: 0.9rem;
+  color: #edf6ff;
+  position: relative;
+  padding-left: 1rem;
+}
+
+.ks-services-checklist-card li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+}
+
+/* =========================================================
+   FAQ + CTA
+========================================================= */
+.ks-services-faq-section {
+  padding: 4rem 0;
+  background: #ffffff;
+}
+
+.ks-services-faq-list {
+  max-width: 58rem;
+  margin: 0 auto;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.ks-services-faq-item {
+  border: 1px solid #e2e8f0;
+  border-radius: 0.9rem;
+  background: #f8fafc;
+  padding: 0.95rem 1rem;
+}
+
+.ks-services-faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.ks-services-faq-item p {
+  margin-top: 0.55rem;
+  color: #475569;
+  line-height: 1.65;
+  font-size: 0.92rem;
+}
+
+.ks-services-bottom-cta {
+  padding: 1rem 0 4.4rem;
+  background: #ffffff;
+}
+
+.ks-services-bottom-cta-box {
+  border-radius: 1.1rem;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  padding: 1.3rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+@media (min-width: 900px) {
+  .ks-services-bottom-cta-box {
+    grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+    align-items: center;
+  }
+}
+
+.ks-services-bottom-cta-box h2 {
+  color: #0f172a;
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+}
+
+.ks-services-bottom-cta-box p {
+  color: #4b5563;
+  margin-top: 0.45rem;
+}
+
 
 /* =========================================================
    ANIMATIONS

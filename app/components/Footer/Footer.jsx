@@ -1,7 +1,9 @@
 // components/Footer/Footer.jsx
 "use client";
 
-import { Mail, Phone, MapPin, Scale } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
 import "./style.css";
 
 export default function Footer() {
@@ -13,7 +15,13 @@ export default function Footer() {
           <div>
             <div className="ks-footer-brand">
               <div className="ks-footer-logo-icon">
-                <img className="ks-logo-icon-footer" src="/Untitled-design.png" alt="" />
+                <Image
+                  className="ks-logo-icon-footer"
+                  src="/Untitled-design.png"
+                  alt="CA Kanika Sharma logo"
+                  width={56}
+                  height={56}
+                />
               </div>
               <div>
                 <h3 className="ks-footer-title">CA Kanika Sharma</h3>
@@ -31,24 +39,24 @@ export default function Footer() {
             <h4 className="ks-footer-heading">Quick Links</h4>
             <ul className="ks-footer-list">
               <li>
-                <a href="/" className="ks-footer-link">
+                <Link href="/" className="ks-footer-link">
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/about" className="ks-footer-link">
+                <Link href="/about" className="ks-footer-link">
                   About
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/services" className="ks-footer-link">
+                <Link href="/services" className="ks-footer-link">
                   Services
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/contact" className="ks-footer-link">
+                <Link href="/contact" className="ks-footer-link">
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -65,7 +73,7 @@ export default function Footer() {
               </li>
               <li>
                 <Phone className="ks-footer-icon" />
-                <a href="tel:+919876543210" className="ks-footer-link">
+                <a href="tel:+917658051945" className="ks-footer-link">
                   +91 76580 51945
                 </a>
               </li>

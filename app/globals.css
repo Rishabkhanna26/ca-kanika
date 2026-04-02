@@ -356,6 +356,218 @@ body {
 }
 
 /* =========================================================
+   HOME EXTRA SECTIONS
+   ========================================================= */
+.ks-home-process-section {
+  padding: 4rem 1rem;
+  background: #ffffff;
+}
+
+.ks-home-process-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .ks-home-process-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.ks-home-process-card {
+  background: #f8fafc;
+  border: 1px solid #e6ebf1;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ks-home-process-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.08);
+}
+
+.ks-home-process-icon {
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 0.8rem;
+  background: #e8f5f1;
+  color: #009b77;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.85rem;
+}
+
+.ks-home-process-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.45rem;
+}
+
+.ks-home-process-text {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #4b5563;
+}
+
+.ks-home-industries-section {
+  padding: 4rem 1rem;
+  background: #f8fafc;
+}
+
+.ks-home-industries-wrap {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.ks-home-industries-subtitle {
+  margin-left: 0;
+  max-width: 48rem;
+}
+
+.ks-home-industries-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.ks-home-industry-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #d9e0ea;
+  background: #ffffff;
+  color: #1f2937;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.ks-home-testimonials-section {
+  padding: 4rem 1rem;
+  background: #ffffff;
+}
+
+.ks-home-testimonials-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .ks-home-testimonials-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.ks-home-testimonial-card {
+  padding: 1.4rem;
+  border-radius: 1rem;
+  border: 1px solid #e6ebf1;
+  background: #f8fafc;
+}
+
+.ks-home-testimonial-text {
+  color: #334155;
+  line-height: 1.7;
+  font-size: 0.94rem;
+}
+
+.ks-home-testimonial-footer {
+  margin-top: 1rem;
+}
+
+.ks-home-testimonial-name {
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.ks-home-testimonial-role {
+  color: #64748b;
+  font-size: 0.85rem;
+  margin-top: 0.15rem;
+}
+
+.ks-home-faq-section {
+  padding: 4rem 1rem;
+  background: #f8fafc;
+}
+
+.ks-home-faq-list {
+  max-width: 56rem;
+  margin: 0 auto;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.ks-home-faq-item {
+  background: #ffffff;
+  border: 1px solid #e6ebf1;
+  border-radius: 0.9rem;
+  padding: 0.95rem 1rem;
+}
+
+.ks-home-faq-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.ks-home-faq-item p {
+  margin-top: 0.6rem;
+  color: #4b5563;
+  line-height: 1.65;
+  font-size: 0.92rem;
+}
+
+.ks-home-cta-section {
+  padding: 4rem 1rem 4.5rem;
+  background: #ffffff;
+}
+
+.ks-home-cta-box {
+  background: linear-gradient(135deg, #002b7f, #001b52);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  color: #ffffff;
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .ks-home-cta-box {
+    grid-template-columns: minmax(0, 1.8fr) minmax(0, 1.2fr);
+    align-items: center;
+  }
+}
+
+.ks-home-cta-box h2 {
+  font-size: clamp(1.45rem, 2.2vw, 2rem);
+  line-height: 1.25;
+}
+
+.ks-home-cta-box p {
+  margin-top: 0.65rem;
+  color: #cde2ff;
+  line-height: 1.65;
+}
+
+.ks-home-cta-actions {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.ks-home-call-link {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 0.9rem;
+  text-decoration: underline;
+}
+
+/* =========================================================
    ANIMATIONS
    ========================================================= */
 @keyframes fadeInLeft {

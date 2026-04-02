@@ -7,6 +7,9 @@ import {
   TrendingUp,
   Users,
   Shield,
+  ClipboardCheck,
+  Building,
+  Briefcase,
 } from "lucide-react";
 import { useRouter } from "next/navigation";
 import "./globals.css";
@@ -43,6 +46,82 @@ export default function HomePage() {
       title: "Business Consulting",
       description:
         "Strategic consulting to streamline operations and improve performance",
+    },
+  ];
+
+  const processSteps = [
+    {
+      icon: <Users size={24} />,
+      title: "Understand Your Goals",
+      description:
+        "We begin with a focused discussion on your business model, risk profile, and current compliance posture.",
+    },
+    {
+      icon: <ClipboardCheck size={24} />,
+      title: "Build A Clear Plan",
+      description:
+        "You receive a practical roadmap with timelines, required documents, and priority actions.",
+    },
+    {
+      icon: <Briefcase size={24} />,
+      title: "Execute With Precision",
+      description:
+        "From filings to advisory, every step is handled with review checkpoints and clear communication.",
+    },
+    {
+      icon: <Shield size={24} />,
+      title: "Stay Compliant",
+      description:
+        "We track critical dates and regulatory updates so your team can focus on operations.",
+    },
+  ];
+
+  const industries = [
+    "Manufacturing",
+    "E-commerce",
+    "Healthcare",
+    "IT Services",
+    "Retail",
+    "Real Estate",
+    "Professional Services",
+    "Education",
+    "Hospitality",
+    "Logistics",
+  ];
+
+  const testimonials = [
+    {
+      text: "Their structured approach to GST and audit preparation reduced our month-end stress significantly.",
+      name: "Aman Arora",
+      role: "Director, Trading Business",
+    },
+    {
+      text: "We moved from reactive compliance to planned decision-making after engaging with the team.",
+      name: "Nidhi Mehta",
+      role: "Founder, D2C Brand",
+    },
+    {
+      text: "Clear communication, practical advice, and timely execution. Exactly what growing companies need.",
+      name: "Rahul Sethi",
+      role: "Operations Head, Manufacturing Unit",
+    },
+  ];
+
+  const faqs = [
+    {
+      question: "What documents should I keep ready for an initial consultation?",
+      answer:
+        "Basic financial statements, GST details, prior-year returns, and any ongoing notices are usually enough to start.",
+    },
+    {
+      question: "Can I get support for both compliance and growth advisory?",
+      answer:
+        "Yes. Engagements can include a compliance baseline and advisory for profitability, cash flow, and expansion planning.",
+    },
+    {
+      question: "How often will I receive updates?",
+      answer:
+        "You will receive periodic updates aligned with filing cycles and milestone-based progress tracking.",
     },
   ];
 
@@ -170,6 +249,125 @@ export default function HomePage() {
                 <p className="ks-service-text">{service.description}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* HOW WE WORK */}
+      <section className="ks-home-process-section">
+        <div className="ks-section-inner">
+          <div className="ks-section-header">
+            <h2 className="ks-section-title">
+              How We <span className="ks-section-highlight">Work</span>
+            </h2>
+            <p className="ks-section-subtitle">
+              A predictable execution model designed for founders, professionals,
+              and business teams.
+            </p>
+          </div>
+
+          <div className="ks-home-process-grid">
+            {processSteps.map((item) => (
+              <div key={item.title} className="ks-home-process-card">
+                <div className="ks-home-process-icon">{item.icon}</div>
+                <h3 className="ks-home-process-title">{item.title}</h3>
+                <p className="ks-home-process-text">{item.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* INDUSTRIES */}
+      <section className="ks-home-industries-section">
+        <div className="ks-section-inner">
+          <div className="ks-home-industries-wrap">
+            <div>
+              <h2 className="ks-section-title">
+                Industries We <span className="ks-section-highlight">Support</span>
+              </h2>
+              <p className="ks-section-subtitle ks-home-industries-subtitle">
+                Experience across varied business models helps us provide faster,
+                context-aware financial guidance.
+              </p>
+            </div>
+            <div className="ks-home-industries-list">
+              {industries.map((industry) => (
+                <span key={industry} className="ks-home-industry-chip">
+                  <Building size={15} />
+                  {industry}
+                </span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* TESTIMONIALS */}
+      <section className="ks-home-testimonials-section">
+        <div className="ks-section-inner">
+          <div className="ks-section-header">
+            <h2 className="ks-section-title">
+              What Clients <span className="ks-section-highlight">Say</span>
+            </h2>
+          </div>
+          <div className="ks-home-testimonials-grid">
+            {testimonials.map((item) => (
+              <article key={item.name} className="ks-home-testimonial-card">
+                <p className="ks-home-testimonial-text">“{item.text}”</p>
+                <div className="ks-home-testimonial-footer">
+                  <p className="ks-home-testimonial-name">{item.name}</p>
+                  <p className="ks-home-testimonial-role">{item.role}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="ks-home-faq-section">
+        <div className="ks-section-inner">
+          <div className="ks-section-header">
+            <h2 className="ks-section-title">
+              Frequently Asked <span className="ks-section-highlight">Questions</span>
+            </h2>
+          </div>
+          <div className="ks-home-faq-list">
+            {faqs.map((faq) => (
+              <details key={faq.question} className="ks-home-faq-item">
+                <summary>{faq.question}</summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FINAL CTA */}
+      <section className="ks-home-cta-section">
+        <div className="ks-section-inner">
+          <div className="ks-home-cta-box">
+            <div>
+              <h2>Need clarity on taxes, audit, or compliance planning?</h2>
+              <p>
+                Book a consultation and get a practical action plan tailored to
+                your business stage.
+              </p>
+            </div>
+            <div className="ks-home-cta-actions">
+              <button
+                type="button"
+                onClick={() => router.push("/contact")}
+                className="ks-hero-primary-btn"
+              >
+                Book Consultation
+                <ArrowRight className="ks-hero-primary-icon" />
+              </button>
+              <a href="tel:+917658051945" className="ks-home-call-link">
+                Direct Call: +91 76580 51945
+              </a>
+            </div>
           </div>
         </div>
       </section>

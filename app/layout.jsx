@@ -2,7 +2,7 @@
 import "./globals.css";
 
 // Components
-import Header from "./components/Header/ Header";
+import Header from "./components/Header/Header";
 // import Navbar from "./components/Navbar/Navbar";
 import Footer from "./components/Footer/Footer";
 
@@ -13,8 +13,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body>
+    <html lang="en" suppressHydrationWarning>
+      <body suppressHydrationWarning>
         <Header />
         {/* <Navbar/> */}
         <main>{children}</main>

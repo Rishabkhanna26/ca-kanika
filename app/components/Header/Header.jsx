@@ -3,7 +3,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Menu, X, Scale } from "lucide-react";
+import Image from "next/image";
+import { Menu, X } from "lucide-react";
 import "./style.css";
 
 export default function Header() {
@@ -22,7 +23,13 @@ export default function Header() {
         {/* Left: Logo */}
         <div className="ks-header-logo">
           <div className="ks-logo-icon">
-            <img className="ks-logo-icon-svg" src="/Untitled-design.png" alt="" />
+            <Image
+              className="ks-logo-icon-svg"
+              src="/Untitled-design.png"
+              alt="CA Kanika Sharma logo"
+              width={60}
+              height={60}
+            />
           </div>
           <div>
             <h1 className="ks-logo-title">CA Kanika Sharma</h1>

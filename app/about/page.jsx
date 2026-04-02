@@ -73,6 +73,47 @@ export default function AboutPage() {
     },
   ];
 
+  const strengths = [
+    { value: "250+", label: "Businesses Supported" },
+    { value: "95%", label: "Retention Rate" },
+    { value: "24-48h", label: "Typical Response Window" },
+    { value: "15+", label: "Sectors Served" },
+  ];
+
+  const focusAreas = [
+    {
+      icon: <Calculator size={22} />,
+      title: "Tax Structuring",
+      description:
+        "Plan tax strategy with practical, law-aligned execution for individuals and businesses.",
+    },
+    {
+      icon: <FileText size={22} />,
+      title: "Audit Readiness",
+      description:
+        "Build clean records, reconciliations, and compliance trails before audit cycles begin.",
+    },
+    {
+      icon: <TrendingUp size={22} />,
+      title: "Business Advisory",
+      description:
+        "Improve margins and cash planning through decision support grounded in your numbers.",
+    },
+    {
+      icon: <Shield size={22} />,
+      title: "Risk & Compliance",
+      description:
+        "Reduce avoidable compliance risk with a calendar-led and review-driven approach.",
+    },
+  ];
+
+  const workPrinciples = [
+    "Clear communication with actionable next steps",
+    "Documentation first approach for better control",
+    "Timely reminders for statutory and tax deadlines",
+    "Practical recommendations with business context",
+  ];
+
   return (
     <div className="about-root pt-16">
       {/* Hero / Intro */}
@@ -86,8 +127,7 @@ export default function AboutPage() {
               </div>
 
               <h1 className="about-title">
-                About{" "}
-                <span className="about-title-accent">CA Kanika Sharma</span>
+                About <span className="about-title-accent">CA Kanika Sharma</span>
               </h1>
 
               <p className="about-lead">
@@ -114,11 +154,7 @@ export default function AboutPage() {
 
                   <div className="quals">
                     {qualifications.map((q, i) => (
-                      <div
-                        key={i}
-                        className="qual-item"
-                        title={q.title}
-                      >
+                      <div key={i} className="qual-item" title={q.title}>
                         <div className="qual-icon">{q.icon}</div>
                         <div>
                           <div className="qual-title">{q.title}</div>
@@ -131,14 +167,26 @@ export default function AboutPage() {
               </div>
             </div>
           </div>
+
+          <div className="about-strength-grid">
+            {strengths.map((item) => (
+              <div key={item.label} className="about-strength-card">
+                <p>{item.value}</p>
+                <span>{item.label}</span>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
+
       {/* Professional Journey */}
       <section className="journey-section">
         <div className="container">
           <div className="journey-header text-center">
             <h2 className="journey-title">Professional Journey</h2>
-            <p className="journey-sub">A track record of excellence and continuous growth</p>
+            <p className="journey-sub">
+              A track record of excellence and continuous growth
+            </p>
           </div>
 
           <div className="journey-wrap">
@@ -153,7 +201,10 @@ export default function AboutPage() {
                   }
                 >
                   <div className="journey-card animate-fadeIn">
-                    <div className="journey-year" style={{ color: "#009B77", fontWeight: 700 }}>
+                    <div
+                      className="journey-year"
+                      style={{ color: "#009B77", fontWeight: 700 }}
+                    >
                       {exp.year}
                     </div>
                     <h3 className="journey-job">{exp.title}</h3>
@@ -170,6 +221,30 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Focus Areas */}
+      <section className="about-focus-section">
+        <div className="container">
+          <div className="values-header text-center">
+            <h2 className="values-title">
+              Practice <span className="about-title-accent">Focus Areas</span>
+            </h2>
+            <p className="values-sub">
+              Core service pillars where clients see the highest long-term value.
+            </p>
+          </div>
+
+          <div className="about-focus-grid">
+            {focusAreas.map((item) => (
+              <article key={item.title} className="about-focus-card">
+                <div className="about-focus-icon">{item.icon}</div>
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Values */}
       <section className="about-values" style={{ backgroundColor: "#f8fafc" }}>
         <div className="container">
@@ -177,9 +252,7 @@ export default function AboutPage() {
             <h2 className="values-title">
               Our Core <span className="about-title-accent">Values</span>
             </h2>
-            <p className="values-sub">
-              The principles that guide everything we do
-            </p>
+            <p className="values-sub">The principles that guide everything we do</p>
           </div>
 
           <div className="values-grid">
@@ -194,30 +267,44 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Why Choose - CTA style */}
-      <section className="why-choose" style={{ backgroundColor: "#002B7F", color: "#fff" }}>
+      {/* Why Choose */}
+      <section
+        className="why-choose"
+        style={{ backgroundColor: "#002B7F", color: "#fff" }}
+      >
         <div className="container text-center">
-          <h2 className="why-title">Why Choose CA Kanika Sharma?</h2>
+          <h2 className="why-title">How We Deliver Value</h2>
 
           <div className="why-grid">
-            <div className="why-card translucent">
-              <h3 className="why-card-title">Personalized Attention</h3>
-              <p>Every client receives dedicated, one-on-one service tailored to their needs</p>
-            </div>
+            {workPrinciples.map((item) => (
+              <div key={item} className="why-card translucent">
+                <h3 className="why-card-title">Client Promise</h3>
+                <p>{item}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
-            <div className="why-card translucent">
-              <h3 className="why-card-title">Expert Knowledge</h3>
-              <p>Stay compliant with latest regulations and tax laws</p>
+      {/* Final CTA */}
+      <section className="about-cta-section">
+        <div className="container">
+          <div className="about-cta-box">
+            <div>
+              <h2>Let&apos;s plan your next financial milestone with confidence.</h2>
+              <p>
+                Whether you need ongoing compliance or strategic advisory,
+                we can design an engagement around your exact requirements.
+              </p>
             </div>
-
-            <div className="why-card translucent">
-              <h3 className="why-card-title">Timely Service</h3>
-              <p>Never miss a deadline with our efficient service delivery</p>
-            </div>
-
-            <div className="why-card translucent">
-              <h3 className="why-card-title">Transparent Pricing</h3>
-              <p>Clear, upfront pricing with no hidden fees or surprises</p>
+            <div className="about-cta-actions">
+              <Link href="/contact" className="about-cta-primary">
+                Schedule Consultation
+                <ArrowRight size={16} />
+              </Link>
+              <Link href="/services" className="about-cta-secondary">
+                Explore Services
+              </Link>
             </div>
           </div>
         </div>
